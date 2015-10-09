@@ -17,7 +17,7 @@ Each field definition comprises two parts. First part consists of [common option
   * [checkbox](checkbox)
   * [radio](radio)
   * [select](select)
-  * [HTML5 inputs](HTML5-inputs). Almost any input which uses `<input type="%type%">` syntax.
+  * HTML5 inputs. Almost any input which uses `<input type="%type%">` syntax. Mechanism is simple: MD YAM searches for a %field-type%.php file, and if it's not found, uses text input template.
 * Special inputs:
   * [wp-color](wp-color) - [wpColorPicker](https://make.wordpress.org/core/2012/11/30/new-color-picker-in-wp-3-5/).
   * [tinymce](tinymce) - [wp_editor](https://codex.wordpress.org/Function_Reference/wp_editor).
