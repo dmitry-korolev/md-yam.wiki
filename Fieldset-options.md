@@ -1,3 +1,4 @@
+## Fieldset types and options
 ##### Avaiable fieldset types:
 
 1. [Post metabox](#post-metabox-type--postmeta)
