@@ -1,4 +1,4 @@
-##### Defaukts
+##### Defaults
 ```
 'type' => 'textarea',
 'attributes => [
