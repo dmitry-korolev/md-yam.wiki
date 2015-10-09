@@ -11,4 +11,7 @@ You can pass a prearranged array of post objects in `'values'` field OR use the 
 ```
 
 ##### Optional
-See https://codex.wordpress.org/Template_Tags/get_posts
+```
+'values' => $posts_array // Array of WP_Post objects
+```
+Also see https://codex.wordpress.org/Template_Tags/get_posts
