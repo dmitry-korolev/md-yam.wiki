@@ -1,8 +1,8 @@
 ##### Defaults
-```
+```php
 'type' => 'textarea',
 'attributes => [
-    'cols' => 40,
+    'cols' => 45,
     'rows' => 5
 ]
 ```
