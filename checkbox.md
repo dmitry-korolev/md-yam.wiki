@@ -1,4 +1,5 @@
 ##### Defaults
 ```
-'type' => 'checkbox'
+'type' => 'checkbox',
+'values' => [%field_name%]
 ```
