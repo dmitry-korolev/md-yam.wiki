@@ -4,7 +4,7 @@ Very basic implementation of ACE editor. To add new themes or languages you have
 'type' => 'code-editor',
 'class' => 'md-codeeditor-container',
 'attributes' => [
-    'height' => '100px',
+    'height' => '200px',
     'width' => '100%',
     'max-width' => '800px'
 ],
