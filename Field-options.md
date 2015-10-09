@@ -6,7 +6,9 @@ Each field definition comprises two parts. First part consists of [common option
 * **type** *(string, required)*. Field type. See available field types below.
 * **descripion** *(string, optional, default `null`)*. Description for the field.
 * **default** *(any, optional, default `null`)*. Default value for the field.
+* **class** *(string, optional, default varies)*. You can use this option to set special class to the input. Note, this will replace default class.
 * **attributes** *(array, optional, default `null`)*. You can pass any attributes to the field as a key-value array. E.g. `'placeholder' => 'My placeholder'` will transform into `placeholder="My placeholder"`
+* **options** *(array, optional, default varies)*. Use this to store special options.
 
 #### Available field types.
 * Basic inputs:
