@@ -20,7 +20,7 @@ Each field definition comprises two parts. First part consists of [common option
   * HTML5 inputs. Almost any input which uses `<input type="%type%">` syntax. Mechanism is simple: MD YAM searches for a %field-type%.php file, and if it's not found, uses text input template.
 * Special inputs:
   * [wp-color](wp-color) - [wpColorPicker](https://make.wordpress.org/core/2012/11/30/new-color-picker-in-wp-3-5/).
-  * [tinymce](tinymce) - [wp_editor](https://codex.wordpress.org/Function_Reference/wp_editor).
+  * [wp-editor](wp-editor) - [wp_editor](https://codex.wordpress.org/Function_Reference/wp_editor).
   * [posts](posts) - posts dropdown.
   * [icon-picker](icon-picker)
   * [wp-image, wp-file](wp-file) - [WP media uploader](https://codex.wordpress.org/Javascript_Reference/wp.media).
