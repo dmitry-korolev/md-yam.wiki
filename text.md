@@ -1,3 +1,5 @@
 ##### Defaults
-* `'type' => 'text'`
-* `'class' => 'regular-text'`
+```
+'type' => 'text',
+'class' => 'regular-text'
+```
