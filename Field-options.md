@@ -4,8 +4,9 @@ Each field definition comprises two parts. First part consists of [common option
 * **title** *(string, required)*. Field title.
 * **name** *(string, required)*. Field name.
 * **type** *(string, required)*. Field type. See available field types below.
-* **descripion** *(string, optional, default `NULL`)*. Description for the field.
-* **default** *(any, optional, default `NULL`)*. Default value for the field.
+* **descripion** *(string, optional, default `null`)*. Description for the field.
+* **default** *(any, optional, default `null`)*. Default value for the field.
+* **attributes** *(array, optional, default `null`)*. You can pass any attributes to the field as a key-value array. E.g. `'placeholder' => 'My placeholder'` will transform into `placeholder="My placeholder"`
 
 #### Available field types.
 * Basic inputs:
