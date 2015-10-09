@@ -16,28 +16,28 @@ Obviously, you can't use this function to get fields, which are not registered v
 Here is a little example:
 
 ```php
-    function my_metabox() {
+function my_metabox() {
 
-        $options = [
-            'title' => 'Test metabox',
-            'id' => 'unique_id',
-            'type' => 'dashboard',
-            'group' => true
-        ];
+    $options = [
+        'title' => 'Test metabox',
+        'id' => 'unique_id',
+        'type' => 'dashboard',
+        'group' => true
+    ];
 
-        $fields = [
-            [
-                'title' => 'Textield',
-                'type' => 'text',
-                'id' => 'unique_meta_id',
-                'default' => 'I am the default value!'
-            ]
-        ];
+    $fields = [
+        [
+            'title' => 'Textield',
+            'type' => 'text',
+            'id' => 'unique_meta_id',
+            'default' => 'I am the default value!'
+        ]
+    ];
 
-        md_yam_mf( $options, $fields );
+    md_yam_mf( $options, $fields );
 
-    }
-    add_action('md_yam_init', 'my_metabox');
+}
+add_action('md_yam_init', 'my_metabox');
 ```
 Compare:
 ```php
