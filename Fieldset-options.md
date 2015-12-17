@@ -2,7 +2,7 @@
 
 1. [Post metabox](#post-metabox-type--postmeta)
 2. [User metabox](#usermeta-type--usermeta)
-2. [User metabox](#termmeta-type--termmeta)
+2. [Term metabox](#termmeta-type--termmeta)
 3. [Dashboard widget](#dashboard-widget-type--dashboard)
 4. [Admin menu page](#admin-menu-page-type--menu_page)
 5. [Admin submenu page](#admin-submenu-page-type--submenu_page)
