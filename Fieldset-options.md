@@ -21,6 +21,9 @@
 #### Usermeta: 'type' => 'usermeta'
 * **user_id** *(int|array, optional, default `false`)*. User id. Single integer or an array of integers. Fields would be shown only on the matched edit screens.
 
+#### Termmeta: 'type' => 'termmeta'
+* **taxonomy** *(int|array, optional, default `category`)*. Taxonomy slug.
+
 #### Dashboard widget: 'type' => 'dashboard'
 This type doesn't have any special options yet.
 
