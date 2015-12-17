@@ -42,7 +42,7 @@ add_action('md_yam_init', 'my_metabox');
 Compare:
 ```php
 // Version 1
-$myoption = get_option('unique_id');
+$value = get_option('unique_id');
 if ( $value ) { // You have to check if option exists.
     $value = $value['unique_meta_id'];
 }
